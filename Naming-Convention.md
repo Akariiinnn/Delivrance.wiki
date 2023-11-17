@@ -15,3 +15,11 @@ And for pull requests we use a specific layout :
 
 ## Description
 ```
+
+As for Issues, here's the template :
+
+```markdown
+# Title
+
+## Issue description
+```
