@@ -10,7 +10,7 @@ Le modèle Gitflow est un modèle de gestion des branches pour Git, proposé par
 
 ### Main
 
-La branche `master` représente le code de production stable. Elle devrait uniquement contenir le code prêt pour le déploiement en production. Chaque merge dans `master` devrait correspondre à une nouvelle version ou une mise en production.
+La branche `main` représente le code de production stable. Elle devrait uniquement contenir le code prêt pour le déploiement en production. Chaque merge dans `main` devrait correspondre à une nouvelle version ou une mise en production.
 
 ### Develop
 
@@ -22,10 +22,10 @@ Pour chaque nouvelle fonctionnalité, une branche de fonctionnalité est créée
 
 ## Branches de Version (Release Branches)
 
-Lorsqu'une version stable est prête pour le déploiement en production, une branche de version est créée à partir de `develop`. Cette branche permet de stabiliser le code en effectuant des correctifs de dernière minute, des tests finaux et en préparant la version pour le déploiement en production. Une fois terminée, la branche de version est fusionnée à la fois dans `develop` et `master`.
+Lorsqu'une version stable est prête pour le déploiement en production, une branche de version est créée à partir de `develop`. Cette branche permet de stabiliser le code en effectuant des correctifs de dernière minute, des tests finaux et en préparant la version pour le déploiement en production. Une fois terminée, la branche de version est fusionnée à la fois dans `develop` et `main`.
 
 ## Branches de Correctif (Hotfix Branches)
 
-Les branches de correctif sont utilisées pour corriger des problèmes critiques dans la production. Elles sont créées à partir de `master`, les correctifs sont appliqués, et une fois les correctifs testés et validés, la branche de correctif est fusionnée à la fois dans `develop` et `master`.
+Les branches de correctif sont utilisées pour corriger des problèmes critiques dans la production. Elles sont créées à partir de `main`, les correctifs sont appliqués, et une fois les correctifs testés et validés, la branche de correctif est fusionnée à la fois dans `develop` et `master`.
 
 Ce modèle offre une structure claire pour le développement collaboratif, permettant la gestion efficace des fonctionnalités, des versions et des correctifs tout au long du cycle de vie du logiciel.
